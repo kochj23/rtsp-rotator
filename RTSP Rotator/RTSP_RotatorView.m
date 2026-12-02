@@ -254,6 +254,7 @@
     self.playerLayer.videoGravity = AVLayerVideoGravityResizeAspect;
     self.playerLayer.autoresizingMask = kCALayerWidthSizable | kCALayerHeightSizable;
 
+    self.playerLayer.zPosition = 100;  // keep video above AppKit-managed subview layers (glass background)
     [targetView.layer addSublayer:self.playerLayer];
 
     // Set up notification observers for player state

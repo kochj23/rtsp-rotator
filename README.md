@@ -20,6 +20,17 @@ summary when AI is off or unreachable.
 
 ---
 
+<!-- watch-it-play:start -->
+## See it in action
+
+A narrated tour of RTSP Rotator (Nova's AI voice; all data on screen is synthetic sample data).
+
+**[RTSP Rotator: a rotating camera wall with an AI health check](https://www.youtube.com/watch?v=IzjPsqOHN4I)**
+
+<a href="https://www.youtube.com/watch?v=IzjPsqOHN4I"><img src="https://img.youtube.com/vi/IzjPsqOHN4I/hqdefault.jpg" width="640" alt="RTSP Rotator: a rotating camera wall with an AI health check"></a>
+
+<!-- watch-it-play:end -->
+
 ## Architecture
 
 ```mermaid
